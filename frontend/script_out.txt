@@ -1,0 +1,1884 @@
+Navigating to http://localhost:5174/
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Couldn't load texture blob:http://localhost:5174/41c0cf7e-8da6-4c79-91ca-a5d206d386d7 {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 28482,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Couldn't load texture blob:http://localhost:5174/32318029-d63f-4667-bb0d-3aed35d3add7 {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 28482,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Couldn't load texture blob:http://localhost:5174/8cda74de-6753-474c-9de1-89f5a37b69e6 {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 28482,
+  columnNumber: 14
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: THREE.GLTFLoader: Couldn't load texture blob:http://localhost:5174/3218d51c-f9f9-459b-9d7a-b849050bac2c {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 28482,
+  columnNumber: 14
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: THREE.GLTFLoader: Couldn't load texture blob:http://localhost:5174/ca3c20a2-c4f4-402f-af26-b6412761423e {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 28482,
+  columnNumber: 14
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+PAGE LOG: [vite] connecting... {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 732,
+  columnNumber: 8
+}
+PAGE LOG: [vite] connected. {
+  url: 'http://localhost:5174/@vite/client',
+  lineNumber: 826,
+  columnNumber: 11
+}
+PAGE LOG: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-VM327NSI.js?v=6b3d5ca6',
+  lineNumber: 19834,
+  columnNumber: 53
+}
+PAGE LOG: THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. {
+  url: 'http://localhost:5174/node_modules/.vite/deps/chunk-3HQHLTJQ.js?v=6b3d5ca6',
+  lineNumber: 745,
+  columnNumber: 14
+}
+PAGE LOG: THREE.GLTFLoader: Unknown extension "KHR_materials_pbrSpecularGlossiness". {
+  url: 'http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=a3596546',
+  lineNumber: 26852,
+  columnNumber: 22
+}
+UNEXPECTED HTML RESPONSE FOR URL: https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/dikhololo_night_1k.hdr
+file:///C:/3D%20Avatar%20Chatbot/English-Tutor-ChatBot-main/frontend/node_modules/puppeteer-core/lib/esm/puppeteer/util/Deferred.js:57
+            this.#timeoutError = new TimeoutError(opts.message);
+                                 ^
+
+TimeoutError: Navigation timeout of 30000 ms exceeded
+    at new Deferred (file:///C:/3D%20Avatar%20Chatbot/English-Tutor-ChatBot-main/frontend/node_modules/puppeteer-core/lib/esm/puppeteer/util/Deferred.js:57:34)
+    at Deferred.create (file:///C:/3D%20Avatar%20Chatbot/English-Tutor-ChatBot-main/frontend/node_modules/puppeteer-core/lib/esm/puppeteer/util/Deferred.js:18:16)
+    at new LifecycleWatcher (file:///C:/3D%20Avatar%20Chatbot/English-Tutor-ChatBot-main/frontend/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/LifecycleWatcher.js:70:46)
+    at CdpFrame.goto (file:///C:/3D%20Avatar%20Chatbot/English-Tutor-ChatBot-main/frontend/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/Frame.js:145:29)
+    at CdpFrame.<anonymous> (file:///C:/3D%20Avatar%20Chatbot/English-Tutor-ChatBot-main/frontend/node_modules/puppeteer-core/lib/esm/puppeteer/util/decorators.js:101:27)
+    at CdpPage.goto (file:///C:/3D%20Avatar%20Chatbot/English-Tutor-ChatBot-main/frontend/node_modules/puppeteer-core/lib/esm/puppeteer/api/Page.js:576:43)
+    at file:///C:/3D%20Avatar%20Chatbot/English-Tutor-ChatBot-main/frontend/test-browser.js:16:16
+
+Node.js v22.16.0

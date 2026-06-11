@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --bg-void: #050508;
+  --bg-hull: #0b0c10;
+  --bg-interior: #12131c;
+  --bg-surface: #1f212d;
+
+  --accent-hal: #8c1c1c; /* Lannister/Spartan Crimson */
+  --accent-warm: #d4af37; /* Burnished Royal Gold */
+  --accent-copper: #c57b32; /* Odyssey Bronze/Copper */
+  --accent-muted: #2c1a1a; /* Deep Red-Brown */
+
+  --text-bone: #e3dec3; /* Aged Scroll/Parchment Bone */
+  --text-hull: #9c9483; /* Weathered Stone Grey */
+  --text-dim: #4a453b;
+
+  --border-hull: #2d2b38;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: #050508;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(140, 28, 28, 0.16) 0%, transparent 60%), /* Spartan Crimson */
+    radial-gradient(ellipse at 80% 20%, rgba(212, 175, 55, 0.12) 0%, transparent 55%), /* Odyssey Gold */
+    radial-gradient(ellipse at 60% 80%, rgba(27, 77, 92, 0.14) 0%, transparent 50%),  /* Aegean Teal */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E");
+  background-size: cover, cover, cover, 600px 600px;
+  color: var(--text-bone);
+  font-family: "Outfit", sans-serif;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-hull);
+  border-radius: 10px;
+}
+
+.avatar-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 50% 45%,
+    transparent 40%,
+    rgba(5, 5, 10, 0.7) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}

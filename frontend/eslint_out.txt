@@ -1,0 +1,74 @@
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\App.jsx
+   1:27  error  'useEffect' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+   1:51  error  'useRef' is defined but never used. Allowed unused vars must match /^[A-Z_]/u     no-unused-vars
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u     no-unused-vars
+  73:14  error  'err' is defined but never used                                                   no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\components\AvatarManager.js
+    1:17  error  'useMemo' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   no-unused-vars
+   13:5   error  'state' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       no-unused-vars
+   18:39  error  'materials' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        no-unused-vars
+   19:13  error  'actions' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          no-unused-vars
+   25:11  error  'mouthRef' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         no-unused-vars
+   31:30  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+  29 |     const blinkTimer = useRef(0);
+  30 |     const blinkDuration = 0.2;
+> 31 |     const nextBlink = useRef(Math.random() * 3 + 3); // 3-6 seconds
+     |                              ^^^^^^^^^^^^^ Cannot call impure function
+  32 |
+  33 |     // Breathing variables
+  34 |     const breathingTimer = useRef(0);  react-hooks/purity
+   85:15  error  'chestBreathing' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   no-unused-vars
+  104:19  error  'currentTime' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\components\AvatarStage.jsx
+  2:18  error  'useFrame' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  5:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u    no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\components\ChatPanel.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\components\MessageBubble.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\components\PersonalitySelector.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\components\SuggestionChips.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\components\TranscriptionStrip.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\components\VoiceMode.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\hooks\useAvatarState.js
+  1:33  error  'useEffect' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\hooks\useSpeechRecognition.js
+  42:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  40 |
+  41 |             recognitionRef.current = recognition;
+> 42 |             setIsReady(true);
+     |             ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  43 |         } else {
+  44 |             console.error("Speech Recognition not supported in this browser.");
+  45 |         }  react-hooks/set-state-in-effect
+
+C:\3D Avatar Chatbot\English-Tutor-ChatBot-main\frontend\src\hooks\useSpeechSynthesis.js
+  1:31  error  'useEffect' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+✖ 23 problems (23 errors, 0 warnings)
+
