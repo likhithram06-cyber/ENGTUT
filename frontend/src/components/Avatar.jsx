@@ -140,26 +140,91 @@ const corresponding = {
 
 const warnedMorphs = new Set();
 
-const getPreferredVoice = () => {
-  const voices = window.speechSynthesis.getVoices();
-  const lang = "en-GB";
-  const nameContains = ["female", "woman", "zira", "hazel", "susan"];
-  return (
-    voices.find(
-      (v) =>
-        v.lang.startsWith(lang) &&
-        nameContains.some((n) => v.name.toLowerCase().includes(n))
-    ) ||
-    voices.find((v) => v.lang.startsWith(lang)) ||
-    voices.find((v) => v.lang.startsWith("en")) ||
-    voices[0]
-  );
+const getPreferredVoice = (availableVoices) => {
+  const voices = (availableVoices && availableVoices.length > 0) 
+    ? availableVoices 
+    : window.speechSynthesis.getVoices();
+
+  const englishVoices = voices.filter((v) => v.lang.startsWith("en"));
+
+  // Premium, highly expressive neural voice keywords
+  const premiumFemaleKeywords = [
+    "natural", "neural", "online", "google us english", "jenny", "aria", "samantha"
+  ];
+
+  // Try to find a premium neural female English voice
+  for (const keyword of premiumFemaleKeywords) {
+    const found = englishVoices.find((v) => {
+      const name = v.name.toLowerCase();
+      // Ensure it is female (not male/guy)
+      const isMale = name.includes("male") || name.includes("guy") || name.includes("david");
+      return name.includes(keyword) && !isMale;
+    });
+    if (found) return found;
+  }
+
+  const maleKeywords = [
+    "male", "guy", "david", "george", "ravi", "stefan", "mark", "daniel", 
+    "james", "richard", "peter", "paul", "steven", "thomas", "john", "hector", 
+    "pavel", "ben", "harry", "calum"
+  ];
+
+  const isMale = (v) => {
+    const name = v.name.toLowerCase();
+    if (name.includes("heera")) return false;
+    const hasSam = name.includes("sam") && !name.includes("samantha");
+    return maleKeywords.some((keyword) => name.includes(keyword)) || hasSam;
+  };
+
+  const femaleVoiceKeywords = [
+    "female", "woman", "girl", "zira", "hazel", "susan", "samantha",
+    "aria", "victoria", "karen", "moira", "tessa", "heera", "veena", "natural",
+    "jenny", "sonia", "emily", "libby", "michelle", "clara", "online", "google us english"
+  ];
+
+  const isFemale = (v) => {
+    const name = v.name.toLowerCase();
+    if (isMale(v)) return false;
+    return femaleVoiceKeywords.some((keyword) => name.includes(keyword));
+  };
+
+  // 1. Try to find a female English voice (e.g. en-GB, en-US, etc.)
+  const englishFemale = englishVoices.find(isFemale);
+  if (englishFemale) return englishFemale;
+
+  // 2. Try to find any English voice that is NOT male
+  const englishNonMale = englishVoices.find((v) => !isMale(v));
+  if (englishNonMale) return englishNonMale;
+
+  // 3. Fallback to any English voice
+  if (englishVoices.length > 0) return englishVoices[0];
+
+  // 4. Fallback to any non-male voice
+  const anyNonMale = voices.find((v) => !isMale(v));
+  if (anyNonMale) return anyNonMale;
+
+  // 5. Absolute fallback
+  return voices[0];
 };
 
 export function Avatar(props) {
-  const { message, onMessagePlayed, loading } = useChat();
+  const { message, onMessagePlayed, loading, mode, setAvatarTranscription } = useChat();
   const { nodes, materials, scene } = useGLTF("/models/64f1a714fe61576b46f27ca2.glb");
   const { animations } = useGLTF("/models/animations.glb");
+
+  const [voices, setVoices] = useState([]);
+
+  useEffect(() => {
+    const updateVoices = () => {
+      const available = window.speechSynthesis.getVoices();
+      setVoices(available);
+    };
+    updateVoices();
+    window.speechSynthesis.onvoiceschanged = updateVoices;
+    return () => {
+      window.speechSynthesis.onvoiceschanged = null;
+    };
+  }, []);
 
   const group = useRef();
   const headBone = useRef();
@@ -217,29 +282,82 @@ export function Avatar(props) {
   useEffect(() => {
     if (loading || !message) return;
 
+    const speechText = message.speechText || message.text;
+    let revealInterval;
     let audio;
+
     if (message.audio) {
+      setAvatarTranscription("");
       audio = new Audio("data:audio/mp3;base64," + message.audio);
       audio.play().catch((err) => console.error("Audio playback error:", err));
       speechStartTime.current = performance.now() / 1000;
       isSpeaking.current = true;
+
+      audio.ontimeupdate = () => {
+        if (!audio.duration) return;
+        const progress = audio.currentTime / audio.duration;
+        const words = speechText.split(" ");
+        const count = Math.min(words.length, Math.ceil(progress * words.length));
+        setAvatarTranscription(words.slice(0, count).join(" "));
+      };
+
       audio.onended = () => {
         isSpeaking.current = false;
+        setAvatarTranscription(speechText); // Ensure full text displays at end
         onMessagePlayed();
       };
     } else {
-      const utterance = new SpeechSynthesisUtterance(message.text);
-      const voice = getPreferredVoice();
+      const utterance = new SpeechSynthesisUtterance(speechText);
+      const voice = getPreferredVoice(voices);
       if (voice) utterance.voice = voice;
-      utterance.rate = 1.0;
+      utterance.rate = 1.08; // Conversational speech speed (slightly reduced)
       utterance.pitch = 1.0;
+
+      let boundaryFired = false;
+      let wordIndex = 0;
+      const words = speechText.split(/\s+/);
 
       utterance.onstart = () => {
         speechStartTime.current = performance.now() / 1000;
         isSpeaking.current = true;
+        setAvatarTranscription("");
+
+        // Start fallback interval to reveal words sequentially in case onboundary doesn't fire.
+        const msPerWord = 360;
+        revealInterval = setInterval(() => {
+          if (!boundaryFired && wordIndex < words.length) {
+            wordIndex++;
+            setAvatarTranscription(words.slice(0, wordIndex).join(" "));
+          }
+        }, msPerWord);
       };
+
+      utterance.onboundary = (event) => {
+        if (event.name === "word") {
+          boundaryFired = true;
+          if (revealInterval) {
+            clearInterval(revealInterval);
+          }
+          const charIndex = event.charIndex;
+          let wordEnd = charIndex;
+          if (event.charLength !== undefined) {
+            wordEnd = charIndex + event.charLength;
+          } else {
+            const remaining = speechText.substring(charIndex);
+            const nextSpace = remaining.search(/\s/);
+            wordEnd = nextSpace === -1 ? speechText.length : charIndex + nextSpace;
+          }
+          const textSoFar = speechText.substring(0, wordEnd);
+          setAvatarTranscription(textSoFar);
+        }
+      };
+
       utterance.onend = () => {
         isSpeaking.current = false;
+        if (revealInterval) {
+          clearInterval(revealInterval);
+        }
+        setAvatarTranscription(speechText); // Ensure full text displays at end
         onMessagePlayed();
       };
 
@@ -248,6 +366,9 @@ export function Avatar(props) {
     }
 
     return () => {
+      if (revealInterval) {
+        clearInterval(revealInterval);
+      }
       if (audio) {
         audio.pause();
       } else {
@@ -255,7 +376,7 @@ export function Avatar(props) {
       }
       isSpeaking.current = false;
     };
-  }, [message, loading, onMessagePlayed]);
+  }, [message, loading, onMessagePlayed, setAvatarTranscription, voices]);
 
   useEffect(() => {
     if (!targetAnimation || !actions[targetAnimation]) return;
@@ -324,18 +445,25 @@ export function Avatar(props) {
     });
   };
 
-  useFrame(({ clock }) => {
+  useFrame((state) => {
+    const { clock, camera } = state;
+
     // Lock character position and Y-rotation to prevent root drift/turning
     if (nodes.Hips) {
       // eslint-disable-next-line react-hooks/immutability
       nodes.Hips.position.x = 0;
       nodes.Hips.position.z = 0;
-      nodes.Hips.rotation.y = 0;
+      nodes.Hips.rotation.y = mode === "chat" ? 0.32 : 0;
     }
 
     if (headBone.current) {
       const targetX = mousePos.current.y * 0.08;
-      const targetY = mousePos.current.x * 0.15;
+
+      // In chat mode, the camera is offset, so calculate the horizontal rotation Y required to
+      // face the camera directly. Adding the mouse position allows looking slightly left/right.
+      const baseRotationY = mode === "chat" ? 0.22 : 0;
+      const targetY = baseRotationY + mousePos.current.x * 0.15;
+
       headBone.current.rotation.x = THREE.MathUtils.lerp(
         headBone.current.rotation.x,
         targetX,

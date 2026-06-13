@@ -23,8 +23,15 @@ export const ChatProvider = ({ children }) => {
   const [chatMessages, setChatMessages] = useState([]);
   const [splitPct, setSplitPct] = useState(55);
   const [isDragging, setIsDragging] = useState(false);
+  const [userTranscription, setUserTranscription] = useState("");
+  const [avatarTranscription, setAvatarTranscription] = useState("");
 
   const cameraZoomed = mode === "chat";
+
+  useEffect(() => {
+    setUserTranscription("");
+    setAvatarTranscription("");
+  }, [mode]);
 
   const chat = useCallback(async (userMessage) => {
     if (!userMessage?.trim()) return;
@@ -32,6 +39,8 @@ export const ChatProvider = ({ children }) => {
     const trimmed = userMessage.trim();
     setChips([]);
     setLastUserMessage(trimmed);
+    setUserTranscription("");
+    setAvatarTranscription("");
     setChatMessages((prev) => [...prev, { text: trimmed, isAI: false }]);
 
     const userEntry = { role: "user", content: trimmed };
@@ -70,9 +79,20 @@ export const ChatProvider = ({ children }) => {
     }
   }, []);
 
-  const onMessagePlayed = () => {
+  const onMessagePlayed = useCallback(() => {
     setMessages((msgs) => msgs.slice(1));
-  };
+  }, []);
+
+  const stopSpeaking = useCallback(() => {
+    setMessages([]);
+    setMessage(null);
+    setAvatarTranscription("");
+    try {
+      window.speechSynthesis.cancel();
+    } catch (e) {
+      console.error("Failed to cancel speech synthesis:", e);
+    }
+  }, []);
 
   useEffect(() => {
     if (messages.length > 0) {
@@ -102,6 +122,11 @@ export const ChatProvider = ({ children }) => {
         setSplitPct,
         isDragging,
         setIsDragging,
+        userTranscription,
+        setUserTranscription,
+        avatarTranscription,
+        setAvatarTranscription,
+        stopSpeaking,
       }}
     >
       {children}

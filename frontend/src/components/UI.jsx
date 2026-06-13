@@ -23,14 +23,14 @@ const Curtain = () => (
   />
 );
 
-const Waveform = ({ hal = false }) => (
+const Waveform = ({ hal = false, gold = false }) => (
   <div style={{ display: "flex", gap: 3, alignItems: "center", height: 20 }}>
     {[0, 1, 2].map((i) => (
       <motion.div
         key={i}
         style={{
           width: 3,
-          background: hal ? "var(--accent-hal)" : "var(--text-bone)",
+          background: gold ? "var(--accent-warm)" : hal ? "var(--accent-hal)" : "var(--text-bone)",
           borderRadius: 2,
         }}
         animate={{ height: [6, 18, 6] }}
@@ -138,6 +138,9 @@ export const UI = () => {
     setSplitPct,
     isDragging,
     setIsDragging,
+    userTranscription,
+    avatarTranscription,
+    stopSpeaking,
   } = useChat();
 
   const inputRef = useRef();
@@ -145,11 +148,32 @@ export const UI = () => {
   const [listening, setListening] = useState(false);
   const [inputValue, setInputValue] = useState("");
   const [curtainVisible, setCurtainVisible] = useState(false);
+  const [micHovered, setMicHovered] = useState(false);
   const prevModeRef = useRef(null);
   const prefersReduced = useReducedMotion();
 
   const isDraggingRef = useRef(false);
   const containerRef = useRef(null);
+  const transcriptionEndRef = useRef(null);
+
+  // Auto-listen turn-taking logic
+  useEffect(() => {
+    if (mode === "voice" && !loading && !message) {
+      const timer = setTimeout(() => {
+        setListening(true);
+      }, 500);
+      return () => clearTimeout(timer);
+    } else {
+      setListening(false);
+    }
+  }, [mode, loading, message]);
+
+  // Scroll to bottom of transcription panel
+  useEffect(() => {
+    if (transcriptionEndRef.current) {
+      transcriptionEndRef.current.scrollIntoView({ behavior: "smooth" });
+    }
+  }, [userTranscription, avatarTranscription]);
 
   const handleDividerMouseDown = () => {
     isDraggingRef.current = true;
@@ -250,81 +274,167 @@ export const UI = () => {
       <VoiceInput listening={listening} setListening={setListening} />
       <div className="avatar-vignette" />
 
+      {/* Chat button in the top-right corner */}
+      <div className="absolute top-6 right-6 z-30 pointer-events-auto">
+        <button
+          onClick={() => setMode("chat")}
+          style={{
+            fontFamily: '"Bebas Neue", sans-serif',
+            fontWeight: 600,
+            fontSize: 15,
+            letterSpacing: "0.12em",
+            color: "var(--text-hull)",
+            background: "rgba(31, 33, 45, 0.6)",
+            backdropFilter: "blur(8px)",
+            border: "1px solid var(--border-hull)",
+            borderRadius: 9999,
+            padding: "8px 20px",
+            cursor: "pointer",
+            transition: "all 200ms",
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.color = "var(--text-bone)";
+            e.currentTarget.style.borderColor = "var(--accent-warm)";
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.color = "var(--text-hull)";
+            e.currentTarget.style.borderColor = "var(--border-hull)";
+          }}
+        >
+          Chat →
+        </button>
+      </div>
+
       <div
         className="pointer-events-none flex flex-col justify-end h-full"
         style={{ padding: "0 24px 32px" }}
       >
         <div className="pointer-events-auto flex flex-col gap-4 max-w-2xl mx-auto w-full">
-          <AnimatePresence>
-            {lastUserMessage && (
+          
+          {/* Status Badges */}
+          <div className="flex justify-center items-center gap-2 mb-2">
+            {listening && !loading && !isSpeaking && (
               <motion.div
-                key={lastUserMessage}
-                initial={{ opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-                transition={{ duration: 0.25 }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.8 }}
+                className="flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold text-green-400 uppercase tracking-widest"
                 style={{
-                  background: "rgba(13,13,21,0.75)",
-                  backdropFilter: "blur(16px)",
-                  borderRadius: "1rem",
-                  padding: "12px 20px",
-                  color: "var(--text-bone)",
+                  background: "rgba(34, 197, 94, 0.15)",
+                  border: "1px solid rgba(34, 197, 94, 0.3)",
                   fontFamily: '"Outfit", sans-serif',
-                  fontWeight: 400,
-                  fontSize: 14,
                 }}
               >
-                {lastUserMessage}
+                <span className="w-2.5 h-2.5 rounded-full bg-green-500 animate-pulse" />
+                Listening
+                <div className="ml-1 flex items-center">
+                  <Waveform gold />
+                </div>
               </motion.div>
             )}
-          </AnimatePresence>
-
-          <AnimatePresence>
-            {chips.length > 0 && (
+            {loading && (
               <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                className="flex flex-wrap gap-2"
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.8 }}
+                className="flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold text-amber-400 uppercase tracking-widest"
+                style={{
+                  background: "rgba(245, 158, 11, 0.15)",
+                  border: "1px solid rgba(245, 158, 11, 0.3)",
+                  fontFamily: '"Outfit", sans-serif',
+                }}
               >
-                {chips.map((chip, i) => (
-                  <ChipButton
-                    key={chip}
-                    chip={chip}
-                    index={i}
-                    magnet
-                    onClick={() => handleChipClick(chip)}
+                <svg
+                  className="animate-spin h-3.5 w-3.5 text-amber-400"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <circle
+                    className="opacity-25"
+                    cx="12"
+                    cy="12"
+                    r="10"
+                    stroke="currentColor"
+                    strokeWidth="4"
                   />
-                ))}
+                  <path
+                    className="opacity-75"
+                    fill="currentColor"
+                    d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
+                  />
+                </svg>
+                Processing
+              </motion.div>
+            )}
+            {isSpeaking && (
+              <motion.div
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.8 }}
+                className="flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold text-red-400 uppercase tracking-widest"
+                style={{
+                  background: "rgba(239, 68, 68, 0.15)",
+                  border: "1px solid rgba(239, 68, 68, 0.3)",
+                  fontFamily: '"Outfit", sans-serif',
+                }}
+              >
+                <span className="w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse" />
+                Speaking
+                <div className="ml-1 flex items-center">
+                  <Waveform hal />
+                </div>
+              </motion.div>
+            )}
+          </div>
+
+          {/* Glassmorphism Transcription Container */}
+          <AnimatePresence mode="wait">
+            {(avatarTranscription || userTranscription) && (
+              <motion.div
+                key={avatarTranscription ? "avatar" : "user"}
+                initial={{ opacity: 0, y: 20, scale: 0.96 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: -20, scale: 0.96 }}
+                transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+                style={{
+                  background: "rgba(11, 12, 16, 0.45)",
+                  backdropFilter: "blur(24px)",
+                  WebkitBackdropFilter: "blur(24px)",
+                  border: "1px solid rgba(255, 255, 255, 0.08)",
+                  borderRadius: "1.25rem",
+                  padding: "20px 24px",
+                  color: "var(--text-bone)",
+                  fontFamily: '"Outfit", sans-serif',
+                  fontSize: "16px",
+                  lineHeight: "1.6",
+                  maxHeight: "150px",
+                  overflowY: "auto",
+                  boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+                  position: "relative",
+                  WebkitMaskImage: "linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)",
+                  maskImage: "linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)",
+                }}
+                className="scrollbar-none"
+              >
+                <div style={{ textAlign: "center", fontWeight: 400, letterSpacing: "0.01em" }}>
+                  {avatarTranscription ? (
+                    <span>{avatarTranscription}</span>
+                  ) : (
+                    <span style={{ color: "rgba(227, 222, 195, 0.7)", fontStyle: "italic" }}>
+                      You: "{userTranscription}"
+                    </span>
+                  )}
+                </div>
+                <div ref={transcriptionEndRef} />
               </motion.div>
             )}
           </AnimatePresence>
 
-          {(isSpeaking || loading) && (
-            <div
-              className="self-end"
-              style={{
-                background: "rgba(28,25,36,0.8)",
-                backdropFilter: "blur(8px)",
-                border: "1px solid var(--border-hull)",
-                borderRadius: 9999,
-                padding: "4px 14px",
-                fontFamily: '"Bebas Neue", sans-serif',
-                fontWeight: 500,
-                fontSize: 11,
-                letterSpacing: "0.28em",
-                textTransform: "uppercase",
-                color: "var(--text-hull)",
-              }}
-            >
-              {loading ? "thinking" : currentEmotion}
-            </div>
-          )}
-
+          {/* Control Bar */}
           <div
             className="flex items-center justify-between"
             style={{
-              background: "rgba(13,13,21,0.6)",
+              background: "rgba(13, 13, 21, 0.65)",
               backdropFilter: "blur(12px)",
               borderRadius: "1rem",
               padding: "12px 16px",
@@ -338,14 +448,15 @@ export const UI = () => {
                 fontSize: 30,
                 letterSpacing: "0.18em",
                 color: "var(--accent-warm)",
+                width: 84, // Explicit width matching the right spacer for perfect alignment
               }}
             >
               ENGTUT
             </span>
 
             <MagneticButton
-              onClick={toggleListening}
-              disabled={loading || isSpeaking}
+              onClick={loading ? undefined : (isSpeaking ? stopSpeaking : toggleListening)}
+              disabled={loading}
               animate={
                 listening && !prefersReduced
                   ? { scale: [1, 1.12, 1] }
@@ -356,59 +467,88 @@ export const UI = () => {
                 height: 56,
                 borderRadius: "50%",
                 background: "var(--bg-surface)",
-                border: `1px solid ${isSpeaking ? "var(--accent-hal)" : listening ? "var(--accent-hal)" : "var(--border-hull)"}`,
+                border: `1px solid ${isSpeaking ? "var(--accent-hal)" : listening ? "var(--accent-warm)" : "var(--border-hull)"}`,
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
                 cursor: "pointer",
                 transition: "all 200ms",
-                opacity: loading || isSpeaking ? 0.7 : 1,
+                opacity: loading ? 0.7 : 1,
               }}
             >
-              {isSpeaking ? (
-                <Waveform hal />
-              ) : (
-                <svg
-                  width={24}
-                  height={24}
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="var(--text-bone)"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"
-                  />
-                </svg>
-              )}
+              <div
+                onMouseEnter={() => setMicHovered(true)}
+                onMouseLeave={() => setMicHovered(false)}
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                }}
+              >
+                {isSpeaking ? (
+                  micHovered ? (
+                    <svg width={14} height={14} fill="var(--accent-hal)" viewBox="0 0 24 24">
+                      <rect x={4} y={4} width={16} height={16} rx={2} />
+                    </svg>
+                  ) : (
+                    <Waveform hal />
+                  )
+                ) : listening ? (
+                  <Waveform gold />
+                ) : (
+                  <svg
+                    width={24}
+                    height={24}
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="var(--text-bone)"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"
+                    />
+                  </svg>
+                )}
+              </div>
             </MagneticButton>
 
-            <button
-              onClick={() => setMode("chat")}
-              style={{
-                fontFamily: '"Bebas Neue", sans-serif',
-                fontWeight: 600,
-                fontSize: 15,
-                letterSpacing: "0.12em",
-                color: "var(--text-hull)",
-                background: "var(--bg-surface)",
-                border: "1px solid var(--border-hull)",
-                borderRadius: 9999,
-                padding: "8px 16px",
-                cursor: "pointer",
-                transition: "all 200ms",
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.color = "var(--text-bone)";
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.color = "var(--text-hull)";
-              }}
-            >
-              Chat →
-            </button>
+            {/* Stop button on the right slot, or spacer to maintain visual balance */}
+            {isSpeaking ? (
+              <button
+                onClick={stopSpeaking}
+                style={{
+                  fontFamily: '"Bebas Neue", sans-serif',
+                  fontWeight: 600,
+                  fontSize: 15,
+                  letterSpacing: "0.12em",
+                  color: "#ff4444",
+                  background: "rgba(140, 28, 28, 0.15)",
+                  border: "1px solid rgba(255, 68, 68, 0.3)",
+                  borderRadius: 9999,
+                  padding: "8px 16px",
+                  cursor: "pointer",
+                  transition: "all 200ms",
+                  width: 84,
+                  textAlign: "center",
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.background = "rgba(140, 28, 28, 0.3)";
+                  e.currentTarget.style.borderColor = "#ff4444";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.background = "rgba(140, 28, 28, 0.15)";
+                  e.currentTarget.style.borderColor = "rgba(255, 68, 68, 0.3)";
+                }}
+              >
+                Stop ■
+              </button>
+            ) : (
+              <div style={{ width: 84 }} />
+            )}
           </div>
         </div>
       </div>
@@ -708,8 +848,37 @@ export const UI = () => {
               e.currentTarget.style.boxShadow = "none";
             }}
           />
+          {isSpeaking && (
+            <button
+              onClick={stopSpeaking}
+              style={{
+                fontFamily: '"Bebas Neue", sans-serif',
+                fontWeight: 600,
+                fontSize: 15,
+                letterSpacing: "0.12em",
+                color: "#ff4444",
+                background: "rgba(140, 28, 28, 0.15)",
+                border: "1px solid rgba(255, 68, 68, 0.3)",
+                borderRadius: 9999,
+                padding: "8px 16px",
+                cursor: "pointer",
+                transition: "all 200ms",
+                flexShrink: 0,
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.background = "rgba(140, 28, 28, 0.3)";
+                e.currentTarget.style.borderColor = "#ff4444";
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.background = "rgba(140, 28, 28, 0.15)";
+                e.currentTarget.style.borderColor = "rgba(255, 68, 68, 0.3)";
+              }}
+            >
+              Stop ■
+            </button>
+          )}
           <AnimatePresence>
-            {inputValue.trim() && (
+            {!isSpeaking && inputValue.trim() && (
               <motion.div
                 key="send"
                 initial={{ scale: 0, opacity: 0 }}
@@ -719,7 +888,7 @@ export const UI = () => {
               >
                 <MagneticButton
                   onClick={sendMessage}
-                  disabled={loading || isSpeaking}
+                  disabled={loading}
                   style={{
                     width: 36,
                     height: 36,
@@ -762,7 +931,7 @@ export const UI = () => {
       <AnimatePresence>
         {curtainVisible && !prefersReduced && <Curtain key="curtain" />}
       </AnimatePresence>
-      <AnimatePresence mode="wait">
+      <AnimatePresence>
         {mode === "voice" ? voiceLayout : chatLayout}
       </AnimatePresence>
     </>

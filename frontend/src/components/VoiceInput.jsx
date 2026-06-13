@@ -1,13 +1,15 @@
-import { useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef } from "react";
 import { useChat } from "../hooks/useChat";
 
 export const VoiceInput = ({ listening, setListening }) => {
-  const { chat } = useChat();
+  const { chat, setUserTranscription } = useChat();
   const recognitionRef = useRef(null);
-  const finalTranscriptRef = useRef("");
-  const isFinalRef = useRef(false);
+  const silenceTimeoutRef = useRef(null);
+  const currentTranscriptRef = useRef("");
+
   const chatRef = useRef(chat);
   const setListeningRef = useRef(setListening);
+  const setUserTranscriptionRef = useRef(setUserTranscription);
 
   useEffect(() => {
     chatRef.current = chat;
@@ -16,6 +18,25 @@ export const VoiceInput = ({ listening, setListening }) => {
   useEffect(() => {
     setListeningRef.current = setListening;
   }, [setListening]);
+
+  useEffect(() => {
+    setUserTranscriptionRef.current = setUserTranscription;
+  }, [setUserTranscription]);
+
+  const submitMessage = useCallback((text) => {
+    if (silenceTimeoutRef.current) {
+      clearTimeout(silenceTimeoutRef.current);
+      silenceTimeoutRef.current = null;
+    }
+    const trimmed = text.trim();
+    if (!trimmed) return;
+
+    recognitionRef.current?.stop();
+    setListeningRef.current(false);
+    setUserTranscriptionRef.current("");
+    chatRef.current(trimmed);
+    currentTranscriptRef.current = "";
+  }, []);
 
   useEffect(() => {
     const SpeechRecognition =
@@ -32,37 +53,58 @@ export const VoiceInput = ({ listening, setListening }) => {
     recognition.lang = "en-GB";
 
     recognition.onresult = (event) => {
+      let interimTranscript = "";
       let finalTranscript = "";
 
       for (let i = event.resultIndex; i < event.results.length; i++) {
         if (event.results[i].isFinal) {
           finalTranscript += event.results[i][0].transcript;
+        } else {
+          interimTranscript += event.results[i][0].transcript;
         }
       }
 
-      if (finalTranscript) {
-        finalTranscriptRef.current = finalTranscript.trim();
-        isFinalRef.current = true;
+      const text = (finalTranscript || interimTranscript).trim();
+      if (text) {
+        currentTranscriptRef.current = text;
+        setUserTranscriptionRef.current(text);
+
+        // VAD Silence Detection
+        if (silenceTimeoutRef.current) {
+          clearTimeout(silenceTimeoutRef.current);
+        }
+
+        silenceTimeoutRef.current = setTimeout(() => {
+          submitMessage(text);
+        }, 1500); // 1.5 seconds silence threshold
       }
     };
 
     recognition.onend = () => {
-      if (isFinalRef.current && finalTranscriptRef.current) {
-        chatRef.current(finalTranscriptRef.current);
-        finalTranscriptRef.current = "";
-        isFinalRef.current = false;
+      if (silenceTimeoutRef.current) {
+        clearTimeout(silenceTimeoutRef.current);
+        silenceTimeoutRef.current = null;
+      }
+      if (currentTranscriptRef.current.trim()) {
+        submitMessage(currentTranscriptRef.current);
       }
       setListeningRef.current(false);
     };
 
-    recognition.onerror = () => {
+    recognition.onerror = (e) => {
+      console.error("SpeechRecognition error:", e);
       setListeningRef.current(false);
     };
 
     recognitionRef.current = recognition;
 
-    return () => recognitionRef.current?.abort();
-  }, []);
+    return () => {
+      if (silenceTimeoutRef.current) {
+        clearTimeout(silenceTimeoutRef.current);
+      }
+      recognitionRef.current?.abort();
+    };
+  }, [submitMessage]);
 
   useEffect(() => {
     if (!recognitionRef.current) return;
@@ -74,6 +116,10 @@ export const VoiceInput = ({ listening, setListening }) => {
         // already started
       }
     } else {
+      if (silenceTimeoutRef.current) {
+        clearTimeout(silenceTimeoutRef.current);
+        silenceTimeoutRef.current = null;
+      }
       recognitionRef.current.stop();
     }
   }, [listening]);

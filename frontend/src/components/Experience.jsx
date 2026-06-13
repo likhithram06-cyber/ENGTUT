@@ -10,8 +10,9 @@ const transparentFallback = <div style={{ background: "transparent" }} />;
 
 export const Experience = () => {
   const cameraControls = useRef();
-  const { mode } = useChat();
+  const { mode, splitPct, isDragging } = useChat();
   const camera = useThree((state) => state.camera);
+  const { width, height } = useThree((state) => state.size);
   const isFirstRender = useRef(true);
 
   useEffect(() => {
@@ -22,21 +23,26 @@ export const Experience = () => {
 
   useEffect(() => {
     if (!cameraControls.current) return;
+
+    let targetX = 0;
+    if (mode === "chat") {
+      const aspect = width / height;
+      const fovRad = (42 * Math.PI) / 180;
+      const halfWidthWorld = 1.4 * Math.tan(fovRad / 2) * aspect;
+      const ndcCenter = -1 + splitPct / 100;
+      // Adding 0.12 shifts the camera right, which moves the avatar slightly left in the viewport
+      targetX = -ndcCenter * halfWidthWorld + 0.12;
+    }
+
+    const transition = isDragging ? false : true;
+
     if (isFirstRender.current) {
-      if (mode === "voice") {
-        cameraControls.current.setLookAt(0, 1.2, 1.8, 0, 1.1, 0, false);
-      } else {
-        cameraControls.current.setLookAt(0, 1.45, 2.4, 0, 1.38, 0, false);
-      }
+      cameraControls.current.setLookAt(targetX, 1.47, 1.4, targetX, 1.37, 0, false);
       isFirstRender.current = false;
     } else {
-      if (mode === "voice") {
-        cameraControls.current.setLookAt(0, 1.2, 1.8, 0, 1.1, 0, true);
-      } else {
-        cameraControls.current.setLookAt(0, 1.45, 2.4, 0, 1.38, 0, true);
-      }
+      cameraControls.current.setLookAt(targetX, 1.47, 1.4, targetX, 1.37, 0, transition);
     }
-  }, [mode]);
+  }, [mode, splitPct, isDragging, width, height]);
 
   useFrame((state, delta) => {
     const targetFov = mode === "voice" ? 38 : 42;
