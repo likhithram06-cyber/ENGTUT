@@ -6,26 +6,35 @@ ENGTUT is a premium, browser-based learning platform featuring **Nova**, an inte
 
 ## 🌟 Key Features
 
-### 1. Interactive 3D Avatar (Nova)
+### 1. Hands-Free Conversational Voice Mode
+*   **Automatic VAD (Voice Activity Detection)**: Redesigned Voice Mode to support fully automatic turn-taking similar to ChatGPT Voice Mode. Detects when you speak and automatically submits the query after `1.5s` of silence.
+*   **Auto-Turn Handshake**: Once Nova finishes speaking, the system automatically transitions back to Listening mode, creating a completely hands-free conversation flow.
+*   **Visual State Badges**: Premium animated badges for **Listening** (pulsing green indicator and waveform), **Processing** (amber loader), and **Speaking** (red indicator and waveform) keep the user informed of active states.
+
+### 2. Live Speech Transcription & Teleprompter
+*   **Real-time Captioning**: Features a premium glassmorphic, blurred-backdrop container showing the user's speech (`You: "..."`) and reveals Nova's responses word-by-word as they speak.
+*   **Bulletproof Fallback Engine**: Uses a custom hybrid typing timer fallback to guarantee transcriptions sync and scroll smoothly even in browser environments where native SpeechSynthesis boundary events fail.
+
+### 3. Dedicated Interruption & Stop Controls
+*   **Speech Abort Options**: Added immediate abort features in both modes to stop the avatar at any time:
+    - **Voice Mode**: A dedicated Stop button appears on the right slot of the bottom control bar during speech.
+    - **Chat Mode**: The Send button dynamically swaps to a crimson **`Stop ■`** button inside the message box while the avatar is speaking.
+
+### 4. Interactive 3D Avatar (Nova)
 *   **Procedural Blinking & Breathing**: The 3D avatar features natural eye blinking, chest breathing cycles, and head-sway camera drifts to ensure realistic idle behavior.
-*   **Locked Root Motion**: Restricts model translations and Y-axis rotation to keep the avatar perfectly centered and facing the camera at all times.
+*   **Locked Root Motion & Panning**: Restricts model translations and Y-axis rotation to keep the avatar perfectly centered. Shipped a horizontal camera shift (`+0.12`) in Chat Mode to move the avatar slightly to the left for better screen balance.
 *   **Smooth Transitions**: Employs rapid `0.15s` animation transitions to prevent T-pose glitches.
 
-### 2. Real-Time Viseme Lip Sync
-*   **Phoneme Parsing**: Analyzes conversational responses on the fly, breaking text down into phoneme tokens (`A`, `B`, `E`, `U`, `F`, `D`, `X`).
-*   **Morph Target Mapping**: Maps the visemes to the 3D model blendshapes in real time, synchronizing the avatar's lip movements with the synthesized audio track.
+### 5. Viseme Lip Sync & TTS Pacing
+*   **Phoneme Parsing & Lip Sync**: Dynamically parses spoken text and maps it to morph targets in real-time.
+*   **Conversational Speech Speed**: Set a conversational voice speed rate of `1.08` to sound natural and warm, prioritizing premium regional English voices.
 
-### 3. Conversational AI & Dynamic Emotions
-*   **Dynamic Response Lengths**: Adjusts the detail and length of tutor explanations dynamically based on the student's message depth.
-*   **Facial Expressions**: Automatically maps tutor responses to facial expressions (happy/smile, thinking, surprised, sad, neutral).
-*   **Interactive Suggestion Chips**: Dynamically generates context-aware conversational path suggestions to help users choose what to practice.
+### 6. Conversational AI & Pronunciation Training
+*   **Detailed IPA & Syllables**: The backend (Groq Llama 3.3) behaves as a professional language tutor, automatically rendering IPA phonetic notation, syllable breakdowns, and articulation tips when asked about word pronunciations.
+*   **Interactive Suggestion Chips**: Generates context-aware conversational path suggestions in Chat Mode.
 
-### 4. Browser Voice Integration
-*   **Voice Mode (Speech-to-Text)**: Standard HTML5 `SpeechRecognition` implementation allows student verbal replies.
-*   **Voice Synthesis (Text-to-Speech)**: Local speech synthesis engine utilizing premium regional English voices.
-
-### 5. Premium Draggable Split UI
-*   **Custom Interface**: Premium dark layout featuring gold indicators, Spartan crimson buttons, and parchment-textured elements.
+### 7. Premium Draggable Split UI
+*   **Custom Layout**: Premium dark layout featuring gold indicators, Spartan crimson buttons, and parchment-textured elements.
 *   **Interactive Split View**: Allows dragging the dividing line between the 3D canvas and the chat interface to adjust the layout dynamically.
 
 ---
